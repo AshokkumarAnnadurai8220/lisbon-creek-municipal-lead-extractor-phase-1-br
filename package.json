@@ -1,0 +1,14 @@
+{
+  "name": "lisbon-creek-municipal-lead-extractor-phase-1-br",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "lint": "tsc --noEmit",
+    "test": "tsc && node --test tests/*.test.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3"
+  }
+}
